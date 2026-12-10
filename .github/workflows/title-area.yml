@@ -4,10 +4,7 @@ name: Title area
 # It reads the title only: no checkout, no labels, no comments, no write access.
 
 on:
-  pull_request:
-    types: [opened, edited, reopened, synchronize]
-  issues:
-    types: [opened, edited, reopened]
+  workflow_dispatch:
 
 permissions: {}
 

@@ -9,8 +9,6 @@ on:
         default: "hy4"
         type: choice
         options: [hy4, inkling, inkspeed, inkmix]
-  push:
-    branches: [ci/intel-runner]
 
 permissions:
   contents: read
